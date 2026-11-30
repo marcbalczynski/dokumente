@@ -1,4 +1,7 @@
-# CLAUDE.md – Dokumente
+# CLAUDE.md
+
+> **Abgelöst am 30.11.2026:** Die Dokumentenablage ist jetzt der Bereich „Dokumente“ im ERP-System. Diese App wird nicht mehr weiterentwickelt; das Portal kopiert ihre Daten beim Start einmalig ins ERP-System.
+ – Dokumente
 
 Hinweise für Claude Code. Diese Datei liegt im Repo, damit sie auf jedem Mac gilt.
 
@@ -19,10 +22,10 @@ Hinweise für Claude Code. Diese Datei liegt im Repo, damit sie auf jedem Mac gi
 
 Die fünf privaten Repos liegen nebeneinander in `~/repository` (auf jedem Mac derselbe Pfad):
 - `erp-system` – **ERP-System** (bis 19.11.2026 „Management-App“, Ordner/Repo `management-app`): Verkauf, Einkauf, Finanzen, EÜR, DATEV …, Browser-App mit SQLite (sql.js); Adresse im Portal `/erp-system/`
-- `portal` – App-Portal und Perl-Server, liefert ERP-System, Gründungskonzept und Dokumente aus (die Website ist dort nur ein Weblink); Docker-Image für das NAS
+- `portal` – App-Portal und Perl-Server, liefert ERP-System und Gründungskonzept aus (die Website ist dort nur ein Weblink); Docker-Image für das NAS
 - `gruendung` – Gründungskonzept (eine HTML-Seite)
 - `website` – Landingpage www.balandurb.de (HTML/CSS, Hosting bei Strato, Vorschau `python3 -m http.server 8091 --bind 127.0.0.1` im Ordner)
-- `dokumente` – kleine Dokumentenablage für allgemeine Dokumente (ähnlich Paperless, minimal); Dateien und Angaben im Portal-Speicher (`/api/blob`, `/api/kv`)
+- `dokumente` – **abgelöst (30.11.2026)**: die Ablage für allgemeine Unterlagen ist jetzt der Bereich **Dokumente** im ERP-System (`erp-system/js/modules/dokumente.js`, Speicher `/api/kv/erp-system/dok-*`, `/api/blob/erp-system`); das Repo bleibt nur als Quelle der einmaligen Datenübernahme (`portal/server.pl`, `integrate_dokumente`)
 
 **Offene Erinnerungen** (beim Start einer Sitzung ansprechen, bis erledigt – dann hier löschen)
 - **Anderer Mac auf Token umstellen** (eingetragen 19.11.2026): Der zweite Mac meldet sich bei GitHub bisher über die Browser-Anmeldung von `gh` an. Er soll – wie dieser Mac – ein **Fine-grained Personal Access Token** nutzen: nur die fünf Repos (`erp-system`, `portal`, `gruendung`, `website`, `dokumente`), Rechte „Contents: Read and write“, im macOS-Schlüsselbund gespeichert. Den Token erstellt und gibt der Nutzer selbst ein. Danach `gh auth logout` bzw. die alte Anmeldung entfernen und mit `git pull`/`git push` in allen fünf Repos prüfen.

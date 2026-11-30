@@ -1,4 +1,6 @@
-# Dokumente
+# Dokumente (abgelöst)
+
+> **Seit 30.11.2026 ein Bereich des ERP-Systems** (Dokumente, `#/dokumente`). Das App-Portal kopiert die Daten dieser App beim Start einmalig in den Speicher des ERP-Systems und entfernt die Kachel; die Originale unter `data/` bleiben als Sicherung liegen.
 
 Kleine Dokumentenablage für allgemeine Dokumente – getrennt vom ERP-System (Geschäft und Finanzen). Bewusst minimal, ähnlich einer „Paperless lite“.
 
